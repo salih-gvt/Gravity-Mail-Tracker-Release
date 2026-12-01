@@ -1,1 +1,1 @@
-# Gravity-Mail-Tracker-Releases-
+# Gravity-Mail-Tracker-Releases
